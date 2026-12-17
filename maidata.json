@@ -2257,7 +2257,11 @@
     "lev_adv": "6",
     "lev_exp": "9",
     "lev_mas": "12",
-    "version": "GreeN"
+    "dx_lev_bas": "3",
+    "dx_lev_adv": "6",
+    "dx_lev_exp": "9+",
+    "dx_lev_mas": "13",
+    "version": "舞萌DX 2027"
   },
   {
     "title": "患部で止まってすぐ溶ける～狂気の優曇華院",
@@ -5818,7 +5822,11 @@
     "lev_adv": "7+",
     "lev_exp": "9",
     "lev_mas": "12+",
-    "version": "FiNALE"
+    "dx_lev_bas": "2",
+    "dx_lev_adv": "6",
+    "dx_lev_exp": "9+",
+    "dx_lev_mas": "13",
+    "version": "舞萌DX 2026"
   },
   {
     "title": "高気圧ねこロック",
@@ -13077,17 +13085,6 @@
     "version": "舞萌DX 2025"
   },
   {
-    "title": "劣等上等",
-    "artist": "Giga / 鏡音リン・レン / Vivid BAD SQUAD「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
-    "category": "niconico＆VOCALOID™",
-    "image_file": "f84641830aac8678.png",
-    "dx_lev_bas": "4",
-    "dx_lev_adv": "6",
-    "dx_lev_exp": "10",
-    "dx_lev_mas": "13",
-    "version": "舞萌DX 2025"
-  },
-  {
     "title": "セカイはまだ始まってすらいない",
     "artist": "ピノキオピー / 初音ミク / ワンダーランズ×ショウタイム「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
     "category": "niconico＆VOCALOID™",
@@ -13192,11 +13189,15 @@
     "artist": "Shoichiro Hirata feat.Sana",
     "category": "舞萌",
     "image_file": "0357191a14ae5114.png",
+    "lev_bas": "4",
+    "lev_adv": "6",
+    "lev_exp": "9",
+    "lev_mas": "13",
     "dx_lev_bas": "3",
     "dx_lev_adv": "6",
     "dx_lev_exp": "10",
     "dx_lev_mas": "13",
-    "version": "舞萌DX 2025"
+    "version": "舞萌DX 2026"
   },
   {
     "title": "Elemental Ethnic",
@@ -13272,17 +13273,6 @@
     "dx_lev_bas": "3",
     "dx_lev_adv": "7",
     "dx_lev_exp": "9+",
-    "dx_lev_mas": "12+",
-    "version": "舞萌DX 2025"
-  },
-  {
-    "title": "自傷無色",
-    "artist": "ササノマリイ / 初音ミク / 25時、ナイトコードで。「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
-    "category": "niconico＆VOCALOID™",
-    "image_file": "49cc18d720e1c23d.png",
-    "dx_lev_bas": "2",
-    "dx_lev_adv": "5",
-    "dx_lev_exp": "9",
     "dx_lev_mas": "12+",
     "version": "舞萌DX 2025"
   },
@@ -14712,5 +14702,227 @@
     "dx_lev_exp": "13",
     "dx_lev_mas": "14",
     "version": "舞萌DX 2026"
+  },
+  {
+    "title": "ATLAS RUSH",
+    "artist": "kanone",
+    "category": "舞萌",
+    "image_file": "499800c520a31d54.png",
+    "dx_lev_bas": "5",
+    "dx_lev_adv": "7+",
+    "dx_lev_exp": "12+",
+    "dx_lev_mas": "14+",
+    "version": "舞萌DX 2026"
+  },
+  {
+    "title": "World's end BLACKBOX",
+    "artist": "打打だいず",
+    "category": "舞萌",
+    "image_file": "4f8dd5d9c721b249.png",
+    "dx_lev_bas": "7+",
+    "dx_lev_adv": "10",
+    "dx_lev_exp": "13",
+    "dx_lev_mas": "14+",
+    "version": "舞萌DX 2026"
+  },
+  {
+    "title": "AFTER PANDORA",
+    "artist": "削除",
+    "category": "舞萌",
+    "image_file": "337975e1e775a059.png",
+    "lev_bas": "3",
+    "lev_adv": "7+",
+    "lev_exp": "12",
+    "lev_mas": "14",
+    "version": "舞萌DX 2026"
+  },
+  {
+    "title": "Xaleid◆scopiX",
+    "artist": "xi",
+    "category": "舞萌",
+    "image_file": "7bf12d9c7382a32c.png",
+    "dx_lev_bas": "7+",
+    "dx_lev_adv": "11",
+    "dx_lev_exp": "13+",
+    "dx_lev_mas": "14+",
+    "dx_lev_remas": "15",
+    "version": "舞萌DX 2026"
+  },
+  {
+    "title": "Ref:rain (for 7th Heaven)",
+    "artist": "カモメサノエレクトリックオーケストラ include Limonène",
+    "category": "舞萌",
+    "image_file": "3012b0903feb6e15.png",
+    "dx_lev_bas": "4",
+    "dx_lev_adv": "8",
+    "dx_lev_exp": "12",
+    "dx_lev_mas": "14",
+    "version": "舞萌DX 2026"
+  },
+  {
+    "title": "Overdose",
+    "artist": "なとり",
+    "category": "流行&动漫",
+    "image_file": "490b7b799906ed51.png",
+    "dx_lev_bas": "1",
+    "dx_lev_adv": "6",
+    "dx_lev_exp": "9+",
+    "dx_lev_mas": "13",
+    "version": "舞萌DX 2027"
+  },
+  {
+    "title": "Bring it on",
+    "artist": "ROF-MAO",
+    "category": "流行&动漫",
+    "image_file": "363781207ec5dea8.png",
+    "dx_lev_bas": "3",
+    "dx_lev_adv": "6",
+    "dx_lev_exp": "10",
+    "dx_lev_mas": "13",
+    "version": "舞萌DX 2027"
+  },
+  {
+    "title": "死ぬな！",
+    "artist": "こっちのけんと",
+    "category": "流行&动漫",
+    "image_file": "e2789c6199c34f12.png",
+    "dx_lev_bas": "3",
+    "dx_lev_adv": "7",
+    "dx_lev_exp": "9+",
+    "dx_lev_mas": "13",
+    "version": "舞萌DX 2027"
+  },
+  {
+    "title": "どんぐりGAME",
+    "artist": "こっちのけんと",
+    "category": "流行&动漫",
+    "image_file": "397c8b650c3db2a1.png",
+    "dx_lev_bas": "2",
+    "dx_lev_adv": "6",
+    "dx_lev_exp": "10",
+    "dx_lev_mas": "13+",
+    "version": "舞萌DX 2027"
+  },
+  {
+    "title": "サイエンス",
+    "artist": "MIMI",
+    "category": "niconico＆VOCALOID™",
+    "image_file": "6ceb98c44af7be68.png",
+    "dx_lev_bas": "4",
+    "dx_lev_adv": "7+",
+    "dx_lev_exp": "10",
+    "dx_lev_mas": "13",
+    "version": "舞萌DX 2027"
+  },
+  {
+    "title": "有頂天ドリーマーズ",
+    "artist": "森羅万象",
+    "category": "东方Project",
+    "image_file": "0448563f0cb284ef.png",
+    "dx_lev_bas": "4",
+    "dx_lev_adv": "7",
+    "dx_lev_exp": "10+",
+    "dx_lev_mas": "13",
+    "version": "舞萌DX 2027"
+  },
+  {
+    "title": "Unwelcome School",
+    "artist": "Mitsukiyo「ブルーアーカイブ -Blue Archive-」",
+    "category": "其他游戏",
+    "image_file": "ba639bf8d279f397.png",
+    "dx_lev_bas": "4",
+    "dx_lev_adv": "7",
+    "dx_lev_exp": "10+",
+    "dx_lev_mas": "12",
+    "dx_lev_remas": "14",
+    "version": "舞萌DX 2027"
+  },
+  {
+    "title": "彩りキャンバス",
+    "artist": "SUGAR RUSH「ブルーアーカイブ -Blue Archive-」",
+    "category": "其他游戏",
+    "image_file": "b13a68ee8c85a999.png",
+    "dx_lev_bas": "3",
+    "dx_lev_adv": "6",
+    "dx_lev_exp": "10",
+    "dx_lev_mas": "13",
+    "version": "舞萌DX 2027"
+  },
+  {
+    "title": "Eureka",
+    "artist": "sasakure.UK × ArmyTom (w/z Bitplane)",
+    "category": "其他游戏",
+    "image_file": "86c38e2cb81ac90a.png",
+    "dx_lev_bas": "3",
+    "dx_lev_adv": "7+",
+    "dx_lev_exp": "11+",
+    "dx_lev_mas": "14",
+    "version": "舞萌DX 2027"
+  },
+  {
+    "title": "ニルヴの心臓",
+    "artist": "TJ.hangneil + Atomic Sphere feat.Annabel",
+    "category": "其他游戏",
+    "image_file": "55313d58f6159663.png",
+    "dx_lev_bas": "6",
+    "dx_lev_adv": "8",
+    "dx_lev_exp": "12+",
+    "dx_lev_mas": "14",
+    "version": "舞萌DX 2027"
+  },
+  {
+    "title": "CiRCLE CAMPAiGN",
+    "artist": "サツキ feat.天音かなた",
+    "category": "舞萌",
+    "image_file": "ec439357b2e17145.png",
+    "dx_lev_bas": "4",
+    "dx_lev_adv": "7+",
+    "dx_lev_exp": "11",
+    "dx_lev_mas": "13+",
+    "version": "舞萌DX 2027"
+  },
+  {
+    "title": "殿ッ！？ご乱心！？",
+    "artist": "Shu feat. 天羽しろっぷ",
+    "category": "舞萌",
+    "image_file": "8b1d4ada02babe00.png",
+    "dx_lev_bas": "6",
+    "dx_lev_adv": "8",
+    "dx_lev_exp": "12+",
+    "dx_lev_mas": "14",
+    "version": "舞萌DX 2027"
+  },
+  {
+    "title": "Magical Paradox",
+    "artist": "Mr.Asyu",
+    "category": "舞萌",
+    "image_file": "0ede230a97b6cb70.png",
+    "dx_lev_bas": "5",
+    "dx_lev_adv": "8",
+    "dx_lev_exp": "11+",
+    "dx_lev_mas": "13+",
+    "version": "舞萌DX 2027"
+  },
+  {
+    "title": "Dazzle hop",
+    "artist": "Sampling Masters MEGA",
+    "category": "音击/中二节奏",
+    "image_file": "7e0a656d5b1753ac.png",
+    "dx_lev_bas": "6",
+    "dx_lev_adv": "9",
+    "dx_lev_exp": "12+",
+    "dx_lev_mas": "14",
+    "version": "舞萌DX 2027"
+  },
+  {
+    "title": "イーヴィルガール",
+    "artist": "Fushi feat.吉乃",
+    "category": "音击/中二节奏",
+    "image_file": "c74cbc076d38f358.png",
+    "dx_lev_bas": "4",
+    "dx_lev_adv": "7+",
+    "dx_lev_exp": "11",
+    "dx_lev_mas": "13+",
+    "version": "舞萌DX 2027"
   }
 ]
